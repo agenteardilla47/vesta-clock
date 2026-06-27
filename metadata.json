@@ -1,0 +1,5 @@
+{
+  "name": "VESTA-16 Mechanical Heart Visualizer",
+  "description": "A 3D CAD-style visualization of the VESTA-16 Mechanical Heart Cylinder, featuring Curta-inspired mechanics and 16-bit map engravings.",
+  "requestFramePermissions": []
+}
